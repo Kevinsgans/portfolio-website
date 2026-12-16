@@ -2,6 +2,7 @@ import emoryAiDataLabPoster from '@/assets/emory-ai-data-lab-poster.jpg';
 import profilePhoto from '@/assets/profile-photo-professional.jpg';
 import mocapImage from '@/assets/Mocap.png';
 import robotVideo from '@/assets/zerolab-robot.mp4';
+import modelOsLogo from '@/assets/model-os-logo.png';
 import zerolabLogo from '@/assets/zerolab-logo.png';
 import kemaiLogo from '@/assets/kemai-logo.png';
 import investAtlantaLogo from '@/assets/invest-atlanta-logo.webp';
@@ -12,7 +13,7 @@ export const portfolioContent: PortfolioContent = {
     name: 'Kevin Gan',
     role: 'Mathematics & Computer Science student',
     introduction:
-      'I build data-intensive and interactive software, from Python analytics pipelines and full-stack applications to real-time motion-capture tools.',
+      'At Model OS, I build an email assistant that runs locally and helps people prioritize and draft replies in Gmail and Outlook. I also work on computer vision and real-time motion capture.',
     about:
       'I study Mathematics and Computer Science at Emory, but most of my work lives between disciplines. I like taking a messy source—live IMU packets, transit data, or a changing feed—and building the path that makes it understandable, dependable, and useful.',
     photo: {
@@ -34,6 +35,12 @@ export const portfolioContent: PortfolioContent = {
     ],
   },
   experience: [
+    {
+      organization: 'Model OS',
+      logo: { src: modelOsLogo, alt: '' },
+      role: 'Machine Learning Software Engineer',
+      dates: 'Nov. 2026 – Present',
+    },
     {
       organization: 'Zerolab Technology',
       logo: { src: zerolabLogo, alt: 'Zerolab Technology logo' },
@@ -233,7 +240,7 @@ export const portfolioContent: PortfolioContent = {
   education: {
     institution: 'Emory University',
     program: 'B.S. in Mathematics & Computer Science',
-    dates: 'Expected Fall 2028',
+    dates: 'Expected June 2029',
     details: [
       'AI applications and algorithms',
       'Statistical computing (R, Python, SQL)',

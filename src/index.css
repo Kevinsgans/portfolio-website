@@ -43,6 +43,9 @@
   --finder-blue: #8ed0f5;
   --finder-ink: #123e5b;
   --finder-border: #397ba4;
+  --finder-rule: rgb(18 62 91 / 30%);
+  --finder-surface: rgb(255 255 255 / 35%);
+  --finder-surface-hover: rgb(255 255 255 / 65%);
   --folder-0: #dce8fb;
   --folder-1: #cbdcf7;
   --folder-2: #b9cff1;
@@ -66,6 +69,12 @@
   --accent-contrast: #ffffff;
   --header: rgb(11 14 20 / 88%);
   --shadow: 0 28px 80px rgb(0 0 0 / 28%);
+  --finder-blue: #193d59;
+  --finder-ink: #e4f2fc;
+  --finder-border: #6899bc;
+  --finder-rule: rgb(151 193 223 / 35%);
+  --finder-surface: rgb(8 22 35 / 35%);
+  --finder-surface-hover: rgb(8 22 35 / 65%);
   --folder-0: #1b3154;
   --folder-1: #203a63;
   --folder-2: #294672;
@@ -370,11 +379,10 @@ button {
   overflow: hidden;
   padding: clamp(1rem, 2.5vw, 2rem);
   border-radius: 20px;
-  color: #f4f1eb;
-  background:
-    radial-gradient(circle at 85% 0%, rgb(255 255 255 / 5%), transparent 30rem),
-    #171715;
-  box-shadow: 0 34px 90px rgb(18 24 36 / 18%);
+  color: var(--text);
+  border: 1px solid var(--border);
+  background: var(--surface-muted);
+  box-shadow: var(--shadow);
 }
 
 .archive-toolbar,
@@ -382,7 +390,7 @@ button {
   display: flex;
   justify-content: space-between;
   gap: 1rem;
-  color: rgb(244 241 235 / 55%);
+  color: var(--text-muted);
   font-family: 'Geist Mono Variable', ui-monospace, monospace;
   font-size: 0.69rem;
   letter-spacing: 0.08em;
@@ -1925,7 +1933,7 @@ button {
   justify-content: space-between;
   gap: 1.5rem;
   padding-block: 1.25rem;
-  border-bottom: 1px solid rgb(18 62 91 / 30%);
+  border-bottom: 1px solid var(--finder-rule);
 }
 
 .project-destination-owner,
@@ -1985,11 +1993,11 @@ button {
   padding: 0.65rem 1rem;
   border: 1px solid var(--finder-border);
   border-radius: 6px;
-  background: rgb(255 255 255 / 35%);
+  background: var(--finder-surface);
 }
 
 .project-destination-link:hover {
-  background: rgb(255 255 255 / 65%);
+  background: var(--finder-surface-hover);
 }
 
 .project-destination-back:hover {
@@ -2014,9 +2022,9 @@ button {
 .project-destination-media-frame {
   overflow: hidden;
   padding: clamp(0.5rem, 2vw, 1.5rem);
-  border: 1px solid rgb(18 62 91 / 30%);
+  border: 1px solid var(--finder-rule);
   border-radius: 8px;
-  background: rgb(255 255 255 / 42%);
+  background: var(--finder-surface);
 }
 
 .project-destination-media a {
@@ -2050,7 +2058,7 @@ button {
   grid-template-columns: minmax(0, 1fr) 14rem;
   gap: clamp(2rem, 6vw, 6rem);
   padding-block: 2.5rem 4rem;
-  border-top: 1px solid rgb(18 62 91 / 30%);
+  border-top: 1px solid var(--finder-rule);
 }
 
 .project-destination-notes {
@@ -2083,14 +2091,14 @@ button {
 
 .project-destination-tags li {
   padding: 0.35rem 0.6rem;
-  border: 1px solid rgb(18 62 91 / 25%);
+  border: 1px solid var(--finder-rule);
   border-radius: 4px;
   font-size: 0.8rem;
 }
 
 .project-destination-footer {
   padding-block: 1.5rem 2rem;
-  border-top: 1px solid rgb(18 62 91 / 30%);
+  border-top: 1px solid var(--finder-rule);
   border-bottom: 0;
 }
 
